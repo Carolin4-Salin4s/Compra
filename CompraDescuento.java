@@ -23,11 +23,9 @@ public class CompraDescuento{
        product5 = scanner.nextDouble();
 
        plus = (product1+product2+product3+product4+product5)*DISCOUNT;
+
+        System.out.printl("Tu total con el 10% de descuento es: "+plus);
        
-       
-
-
-
 
 
 
