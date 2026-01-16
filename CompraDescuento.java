@@ -10,7 +10,6 @@ public class CompraDescuento{
        double product4;
        double product5;
        double plus;
-       double result;
 
        System.out.printl("Dime el primer precio: ");
        product1 = scanner.nextDouble();
@@ -22,6 +21,10 @@ public class CompraDescuento{
        product4 = scanner.nextDouble();
         System.out.printl("Dime el quinto precio: ");
        product5 = scanner.nextDouble();
+
+       plus = (product1+product2+product3+product4+product5)*DISCOUNT;
+       
+       
 
 
 
